@@ -253,6 +253,7 @@ Explicit selection is useful when the desired mode matters:
 - “`$council` with cax, ccx and dswe: each panelist reads ~/.agents/skills/be-ambitious/SKILL.md and applies it in prompt mode to "improve the morning market report". Judges rank the plans by how far each goes above and beyond while still delivering the report, with judges that can actually run.”
 - “`$be-ambitious $learning-workspace`: sgrep finds the right file in its top five for 60 % of our code questions. Get it to where the best code-search systems are. Hunt with `$solutionize` (four cax, two ccx); when two designs tie on the check, have `$council` choose.” More combinations are in `be-ambitious`'s [examples](skills/be-ambitious/references/examples.md).
 - “Use `$move-37` to reframe this proposed caching layer into direct, upstream, and non-obvious options before we implement.”
+- “Use `$change-risk` on my unpushed commits before I push.” Name a commit, range, branch, or PR to rate that instead.
 - “Use `$explain-code` in codebase mode to make a self-contained HTML onboarding guide.”
 - “Use `$show-me-clearly` to explain this unfamiliar subsystem, pinned change, or settled phased plan through one question-led visual walkthrough.”
 - “Use `$show-code` to explain this diff in codebase context: trace one input, explain the data contracts, and show why the important lines work.”
@@ -313,6 +314,7 @@ invocation.
 | Explain research | Did the user explicitly request a durable HTML synthesis or deep tutorial of an inspected document corpus? | [`explain-research`](skills/explain-research/SKILL.md), explicit only |
 | Verify | Does the result satisfy the accepted outcome and invariants? | [`verify-change`](skills/verify-change/SKILL.md), reusing sufficient current evidence |
 | Review | Does the patch contain defects, regressions, unsafe scope, or missing tests? | [`diff-review`](skills/diff-review/SKILL.md) |
+| [`change-risk`](skills/change-risk/SKILL.md) | You explicitly want a low, medium, or high risk rating for landing a commit (by default the unpushed ones), range, branch, or PR, judged against what you intended, with the gaps behind it. | You want the defects found (`diff-review`), the agreed outcome proven (`verify-change`), or the gaps fixed. |
 | Simplify one change | Did the user explicitly ask what retained complexity can be removed from one concrete diff? | [`simplify-review`](skills/simplify-review/SKILL.md) |
 | Simplify a repository or plan | Was an audit requested, or does concrete machinery burden the affected feature/plan? | [`simplify-audit`](skills/simplify-audit/SKILL.md), staying inside the declared scope |
 | Build minimally | Did the user explicitly request the smallest complete implementation or design for a bounded task? | [`ponytail`](skills/ponytail/SKILL.md), explicit only |
@@ -554,6 +556,7 @@ assessment may move them on demand or retire them.
 | Production code for one settled slice | `implement-change` |
 | Evidence that the result satisfies the contract | `verify-change` |
 | A defect hunt against the patch | `diff-review` |
+| A quick low/medium/high rating of how risky a commit or PR is to land, against your intent | `$change-risk` |
 | Safe simplification advice for one exact diff | `$simplify-review` |
 | A repository or plan/design simplification audit | `simplify-audit` |
 | The smallest complete bounded implementation or design | `$ponytail` |

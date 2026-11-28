@@ -2045,6 +2045,24 @@
         "local_modifications": "Vendored with minimal adaptation: canonical quoted frontmatter, explicit-only invocation metadata, $move-37 input wording beside the source /move-37 form, LICENSE and NOTICE. The three-move reframe-and-stop contract otherwise follows the source."
       },
       "source": "skills/move-37"
+    },
+    "change-risk": {
+      "dependencies": [],
+      "effect_ceiling": "read-only",
+      "evaluation_profile": "explicit-only-change-risk-rating",
+      "install_targets": [
+        "~/.agents/skills/change-risk"
+      ],
+      "lifecycle": "experimental",
+      "ownership": "custom",
+      "provenance": {
+        "license": "MIT",
+        "origin": "https://github.com/warpdotdev/common-skills.git",
+        "reference_revision": "8792394ff1b655e0af451b8fabb68ef0cfcbd208",
+        "revision": "2026-11-27-initial",
+        "local_modifications": "Adapted from merge-risk (which credits Matt Pocock's MIT pr skill): renamed for commits as the main target alongside ranges, branches, working-tree changes and PRs, defaulting to unpushed commits; Alignment judged against user intent from the invocation, originating request or session history, with commit messages, PR descriptions and issues demoted to the author's account; only observed verification counts; rollback priced by local, pushed or built-on state; read-only authority, an Intent output line, explicit-only metadata, LICENSE and NOTICE. Categories, verdicts, weights, thresholds and the internal score follow the source."
+      },
+      "source": "skills/change-risk"
     }
   }
 }
